@@ -1,0 +1,2 @@
+# clipfy-e
+clipgenerator
